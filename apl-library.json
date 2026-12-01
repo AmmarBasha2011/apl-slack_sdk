@@ -1,0 +1,20 @@
+{
+  "name": "slack_sdk",
+  "package": "slack-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة slack_sdk — واجهة سلاك للغة APL",
+  "description": "واجهة سلاك. كلمات عربية للغة APL تلف حزمة slack_sdk.",
+  "entry": "slack_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "slack-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "slack_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-slack_sdk"
+}
