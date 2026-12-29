@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة slack_sdk للغة APL
 
 واجهة سلاك. كلمات عربية للغة APL تلف حزمة Python الحقيقية `slack_sdk`.
